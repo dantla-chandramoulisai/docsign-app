@@ -1,0 +1,17 @@
+# Node / React
+node_modules/
+build/
+dist/
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
